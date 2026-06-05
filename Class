@@ -1,0 +1,10 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double kilometers = sc.nextDouble();
+        int meters = (int)(kilometers * 1000);
+        System.out.println(meters);
+        sc.close();
+    }
+}
